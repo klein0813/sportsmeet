@@ -1,8 +1,8 @@
 import axios from 'axios';
-import { HOST, PORT } from './utils/constant';
+// import { HOST, PORT } from './utils/constant';
 
 const instance = axios.create({
-  baseURL: `${HOST}:${PORT}/`,
+  baseURL: `api/`,
   timeout: 10000,
   headers: {}
 })
